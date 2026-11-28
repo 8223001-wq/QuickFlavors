@@ -1,7 +1,5 @@
-# firstprogect
-
-A new Flutter project.
-
+# Quick Flavors
+A Flutter app to discover quick and easy recipes.
 ## Getting Started
 
 This project is a starting point for a Flutter application.
